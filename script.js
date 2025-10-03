@@ -1,8 +1,8 @@
-const quote = [
+const quotes = [
     "Stay hungry, stay foolish. - Steve Jobs",
     "Talk is cheap. Show me the code. - Linus Torvalds",
     "Programs must be written for people to read. - Harold Abelson",
-    "Code never HTMLDataListElement, comments sometimes do. - Ron Jeffries"
+    "Code never lies, comments sometimes do. - Ron Jeffries"
 
 ];
 
